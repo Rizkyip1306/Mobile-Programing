@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menu_stats"
+        android:title="Statistik Belajar"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_guide"
+        android:title="Panduan Format File"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_about"
+        android:title="Tentang Aplikasi"
+        app:showAsAction="never" />
+</menu>
